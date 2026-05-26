@@ -1,0 +1,69 @@
+.carouselContainer {
+  padding: 2rem 5%;
+  background-color: #0f0f0f; /* Near Black [cite: 265] */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-family: "Montserrat", sans-serif; /* [cite: 271] */
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.arrowBtn {
+  background: rgba(30, 30, 30, 0.8); /* Surface [cite: 266] */
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.arrowBtn:hover {
+  background-color: #e50914; /* Primary Red [cite: 267] */
+  transform: scale(1.1);
+}
+
+.scrollWrapper {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  scroll-behavior: smooth;
+  /* Hide scrollbar for Chrome/Safari/Opera */
+}
+
+.scrollWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+/* Ensure cards don't shrink [cite: 273] */
+.cardItem {
+  flex: 0 0 auto;
+  width: 200px;
+}
+
+@media (max-width: 768px) {
+  .cardItem {
+    width: 180px; /* Mobile width requirement [cite: 273] */
+  }
+  .controls {
+    display: none; /* Rely on touch swipe on mobile */
+  }
+}

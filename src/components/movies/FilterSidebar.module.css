@@ -1,0 +1,78 @@
+.sidebar {
+  background-color: #1e1e1e; /* Surface color [cite: 266] */
+  padding: 1.5rem;
+  border-radius: 8px;
+  color: #ffffff;
+  min-width: 250px;
+  height: fit-content;
+}
+
+.sectionTitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #e50914; /* Primary Red [cite: 267] */
+  padding-bottom: 0.5rem;
+}
+
+.filterGroup {
+  margin-bottom: 2rem;
+}
+
+.filterGroup h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #b0b0b0; /* Text Secondary [cite: 271] */
+}
+
+.genreList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* Custom Checkbox Styling */
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.checkboxContainer:hover {
+  color: #e50914;
+}
+
+.rangeInput {
+  width: 100%;
+  accent-color: #e50914; /* Primary color for sliders */
+  cursor: pointer;
+}
+
+.resetBtn {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: transparent;
+  border: 1px solid #e50914;
+  color: #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.resetBtn:hover {
+  background-color: #e50914;
+}
+
+/* Mobile Responsiveness [cite: 281] */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+}

@@ -1,0 +1,75 @@
+.castContainer {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding: 1rem 0 2rem 0;
+  scroll-behavior: smooth;
+  /* Hide scrollbar for cleaner look, but keep functionality */
+  scrollbar-width: thin;
+  scrollbar-color: #e50914 #1e1e1e;
+}
+
+/* Custom scrollbar for Chrome/Safari */
+.castContainer::-webkit-scrollbar {
+  height: 6px;
+}
+
+.castContainer::-webkit-scrollbar-track {
+  background: #1e1e1e;
+  border-radius: 10px;
+}
+
+.castContainer::-webkit-scrollbar-thumb {
+  background: #e50914;
+  border-radius: 10px;
+}
+
+.actorCard {
+  flex: 0 0 140px; /* Fixed width so they don't shrink */
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.actorCard:hover {
+  transform: translateY(-5px);
+}
+
+.actorCard img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  margin-bottom: 0.8rem;
+  background-color: #1e1e1e; /* Placeholder color while loading */
+}
+
+.actorName {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.characterName {
+  font-size: 0.8rem;
+  color: #b0b0b0;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .actorCard {
+    flex: 0 0 120px;
+  }
+
+  .actorCard img {
+    height: 160px;
+  }
+}

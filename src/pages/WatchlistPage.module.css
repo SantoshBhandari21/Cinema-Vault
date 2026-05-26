@@ -1,0 +1,72 @@
+.container {
+  padding: 4rem 5%;
+  min-height: 80vh;
+  background-color: #0f0f0f;
+}
+
+.header {
+  margin-bottom: 3rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 1rem;
+}
+
+.header h1 {
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #e50914; /* Primary Red */
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 5rem;
+  color: #b0b0b0;
+}
+
+.icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.emptyState h2 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.exploreBtn {
+  margin-top: 2rem;
+  background-color: #e50914;
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.exploreBtn:hover {
+  background-color: #b20710;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+}

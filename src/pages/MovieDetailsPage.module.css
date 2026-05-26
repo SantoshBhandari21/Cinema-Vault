@@ -1,0 +1,96 @@
+.detailsPage {
+  background-color: #0f0f0f;
+  color: white;
+  min-height: 100vh;
+}
+
+.banner {
+  position: relative;
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 5% 4rem 5%;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to top,
+    #0f0f0f 10%,
+    rgba(15, 15, 15, 0.7) 50%,
+    rgba(15, 15, 15, 0.4) 100%
+  );
+}
+
+.headerContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.poster {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  display: block;
+}
+
+.text h1 {
+  font-size: 3.5rem;
+  margin-bottom: 0.5rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.tagline {
+  font-style: italic;
+  color: #b0b0b0;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.overview {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 800px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 900px) {
+  .banner {
+    height: auto;
+    padding-top: 6rem;
+  }
+  .headerContent {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .poster {
+    width: 200px;
+  }
+  .text h1 {
+    font-size: 2rem;
+  }
+}

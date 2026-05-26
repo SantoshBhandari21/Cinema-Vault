@@ -1,0 +1,54 @@
+.searchContainer {
+  padding: 2rem 5%;
+  min-height: 80vh;
+  background-color: #0f0f0f;
+}
+
+.searchHeader {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.searchHeader h1 {
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 600px;
+  padding: 1rem 1.5rem;
+  border-radius: 30px;
+  border: 2px solid #333;
+  background: #1e1e1e;
+  color: white;
+  font-size: 1.2rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.searchInput:focus {
+  border-color: #e50914; /* Primary Red */
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.noResults {
+  color: #b0b0b0;
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+  .resultsGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+}
